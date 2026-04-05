@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+build/
+dist/
+*.log
+Thumbs.db
+*.swp
+*.swo
